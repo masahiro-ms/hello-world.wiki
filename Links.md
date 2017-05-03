@@ -1,0 +1,1 @@
+http://masahiro-ms.hatenablog.com/
